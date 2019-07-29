@@ -3,7 +3,7 @@ Usage : -
 To use this project follow the steps mentioned below :  
 1. Git clone the repository.
 2. You can either directly install the dependencies from requirements.txt file or make a project level virtual environment and then install. The latter approach would be recommended.
-3. You can download the weights file from [here](https://drive.google.com/file/d/1pQhydDyJJqy95vdV8KCrKCM2XcDbM2xT/view?usp=sharing)and rename it to yolov3.weights
+3. You can download the weights file from [here](https://drive.google.com/file/d/1pQhydDyJJqy95vdV8KCrKCM2XcDbM2xT/view?usp=sharing) and rename it to yolov3.weights
 4. Create a new folder inside your repository and rename it to sample_video. This folder will contain the video clips on which you want to run the calibration program. Create another new folder and rename it to polar, they will store the start and endpoints of the line segments. For extrinsic as well as intrinsic calibration it is advisable to have videos from the cameras which captures an intersection where vehicles are moving in perpendicular directions.
 5. Then run the calibration file with just the video name for instance: - python3 untitled.py --video vlc-record-2019-05-17-10h41m37s-GP030106.MP4-.mp4
 6. The video will start playing, showing the trajectories of vehicles. As soon as you see any of the vehicle crossing the frame in horizontal direction press the ESC key.
